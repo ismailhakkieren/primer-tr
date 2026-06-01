@@ -1,0 +1,14 @@
+{
+  "name": "primer-tr",
+  "version": "1.0.0",
+  "description": "GitHub Primer CSS için Türkçe a11y + form yardımcısı.",
+  "main": "src/primer-tr.js",
+  "files": ["src", "examples", "README.md", "LICENSE"],
+  "scripts": { "test": "echo \"No tests yet\" && exit 0" },
+  "keywords": ["primer", "primer-css", "github", "turkish", "türkçe", "tr", "i18n", "a11y"],
+  "author": "İsmail Hakkı Eren",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/ismailhakkieren/primer-tr.git" },
+  "homepage": "https://github.com/ismailhakkieren/primer-tr",
+  "peerDependencies": { "@primer/css": ">=21.0.0" }
+}

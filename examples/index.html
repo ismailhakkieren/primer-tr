@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Primer TR — Demo</title>
+  <link rel="stylesheet" href="https://unpkg.com/@primer/css@21.5.4/dist/primer.css">
+</head>
+<body class="color-bg-default color-fg-default p-5">
+  <h1 class="h1-mktg">Primer Türkçe Demo</h1>
+  <p class="color-fg-muted">GitHub'ın Primer CSS framework'ü ile Türkçe arayüz.</p>
+
+  <h3 class="h3 mt-4">Kart</h3>
+  <div class="Box">
+    <div class="Box-header d-flex flex-items-center">
+      <h3 class="Box-title">Proje Ayarları</h3>
+      <button class="btn-octicon ml-auto" aria-label="">×</button>
+    </div>
+    <div class="Box-body">
+      <p>Proje adınızı ve görünürlüğünüzü buradan değiştirebilirsiniz.</p>
+    </div>
+    <div class="Box-footer text-right">
+      <button class="btn btn-danger">Sil</button>
+      <button class="btn btn-primary">Kaydet</button>
+    </div>
+  </div>
+
+  <h3 class="h3 mt-4">Form</h3>
+  <form>
+    <div class="form-group">
+      <div class="form-group-header">
+        <label for="repo-name">Depo adı</label>
+      </div>
+      <div class="form-group-body">
+        <input class="form-control" type="text" id="repo-name" placeholder="benim-yeni-projem" required>
+      </div>
+      <p class="note">Sadece harf, rakam ve tire kullanın.</p>
+    </div>
+
+    <div class="form-group">
+      <div class="form-group-header">
+        <label for="email">E-posta</label>
+      </div>
+      <div class="form-group-body">
+        <input class="form-control" type="email" id="email" required>
+      </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Depo Oluştur</button>
+  </form>
+
+  <h3 class="h3 mt-4">Flash Mesajları</h3>
+  <div class="flash flash-success mt-2">İşlem başarılı!</div>
+  <div class="flash flash-warn mt-2">Şifreniz yakında sona erecek.</div>
+  <div class="flash flash-error mt-2">Hata: Şanlıurfa kaydedilemedi.</div>
+
+  <script src="../src/primer-tr.js"></script>
+  <script>PrimerTR.autoInit();</script>
+</body>
+</html>
